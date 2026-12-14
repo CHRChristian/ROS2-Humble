@@ -1,0 +1,13 @@
+   {
+     "name": "ROS 2 Humble Desktop",
+     "image": "osrf/ros:humble-desktop",
+     "customizations": {
+       "vscode": {
+         "extensions": [
+           "ms-iot.vscode-ros",
+           "ms-python.python"
+         ]
+       }
+     },
+     "remoteUser": "root"
+   }
